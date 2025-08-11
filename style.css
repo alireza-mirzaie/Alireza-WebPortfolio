@@ -1,0 +1,136 @@
+/* فونت و بیس کلی */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #111;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* هدر */
+header {
+    background: linear-gradient(90deg, #ff7eb3, #65d3ff);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* کارت‌های پروژه */
+.card {
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #65d3ff;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #ccc;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #65d3ff, #ff7eb3);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    opacity: 0.8;
+}
+
+/* فوتر */
+footer {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: #65d3ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* واکنش‌گرایی */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    header p {
+        font-size: 1rem;
+    }
+}
+/* انیمیشن اسکرول */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #00f2fe, #4facfe);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.3);
+}
+
+.btn::after {
+  content: " ➜";
+  transition: margin-left 0.3s ease;
+}
+
+.btn:hover::after {
+  margin-left: 8px;
+}
